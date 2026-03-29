@@ -1,0 +1,7 @@
+{
+  "dataset": "iris",
+  "n_clusters": 3,
+  "seed": 42,
+  "iterations_recorded": 5,
+  "final_inertia": 68.16190798287143
+}
